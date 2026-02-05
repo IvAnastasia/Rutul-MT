@@ -1,0 +1,24 @@
+% GPT-4o-mini Rutul -> Dzhilikhur: top-3, top-5, top-7 context comparison
+% Graphic: run results/plot_rutul_dzhilikhur_top_k.py to generate .pdf and .png
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{results/rutul_dzhilikhur_top_k_comparison.pdf}
+\caption{GPT-4o-mini Rutul $\to$ Dzhilikhur: BLEU, chrF and CER by top-$k$ few-shot context ($k=3,5,7$).}
+\label{fig:rutul_dzhilikhur_top_k}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lccc}
+\toprule
+ & BLEU $\uparrow$ & chrF $\uparrow$ & CER $\downarrow$ \\
+\midrule
+top-3 context & 58.68 & 77.02 & 0.19 \\
+top-5 context & \textbf{61.91} & \textbf{79.66} & \textbf{0.17} \\
+top-7 context & 22.73 & 41.63 & 0.45 \\
+\bottomrule
+\end{tabular}
+\caption{GPT-4o-mini Rutul $\to$ Dzhilikhur: effect of top-$k$ few-shot context ($k=3,5,7$). Best in bold.}
+\label{tab:rutul_dzhilikhur_top_k}
+\end{table}

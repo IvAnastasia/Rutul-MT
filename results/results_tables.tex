@@ -1,0 +1,84 @@
+% Table 1: T5 English→Rutul (single + all dialects, two settings)
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lccc}
+\toprule
+ & BLEU $\uparrow$ & chrF $\uparrow$ & CER $\downarrow$ \\
+\midrule
+English $\to$ Rutul & 2.00 & 7.30 & 0.87 \\
+English $\to$ Kina & 0.85 & 7.84 & 1.35 \\
+English $\to$ Khnov & 2.52 & 10.09 & 1.14 \\
+English $\to$ all dialects (exact) & 21.29 & 43.64 & 0.35 \\
+English $\to$ all dialects (any) & \textbf{25.35} & \textbf{49.14} & \textbf{0.29} \\
+\bottomrule
+\end{tabular}
+\caption{T5 English $\to$ Rutul (train/val/test). BLEU and chrF $\uparrow$; CER $\downarrow$. Best in bold.}
+\label{tab:t5_english_rutul}
+\end{table}
+
+% Table 2: T5 dialect→dialect
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lccc}
+\toprule
+ & BLEU $\uparrow$ & chrF $\uparrow$ & CER $\downarrow$ \\
+\midrule
+Myukhrek $\to$ Dzhilikhur (T5) & \textbf{28.31} & \textbf{51.57} & \textbf{0.24} \\
+Rutul $\to$ Dzhilikhur (T5) & 14.74 & 35.52 & 0.41 \\
+\bottomrule
+\end{tabular}
+\caption{T5 dialect $\to$ dialect (train/val/test). Best in bold.}
+\label{tab:t5_dialect}
+\end{table}
+
+% Table 3: LLM English→Rutul (requires \usepackage{multirow})
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{llccc}
+\toprule
+Model & Condition & BLEU $\uparrow$ & chrF $\uparrow$ & CER $\downarrow$ \\
+\midrule
+\multirow{5}{*}{GPT-4o-mini} & no context & 0.33 & 3.47 & 1.11 \\
+ & feature desc. & 10.04 & 26.44 & 0.82 \\
+ & language info & 0.20 & 3.04 & 1.39 \\
+ & top-$k$ context & 9.64 & 23.84 & 0.94 \\
+ & top-$k$ + feat. desc. & \textbf{16.03} & \textbf{37.78} & \textbf{0.66} \\
+\multirow{5}{*}{Claude Sonnet 4.5} & no context & 1.09 & 7.42 & 1.03 \\
+ & feature desc. & 21.12 & 35.70 & 0.58 \\
+ & language info & 0.58 & 8.85 & 1.00 \\
+ & top-$k$ context & 12.26 & 29.30 & 0.70 \\
+ & top-$k$ + feat. desc. & \textbf{27.58} & \textbf{48.92} & \textbf{0.44} \\
+\bottomrule
+\end{tabular}
+\caption{LLM English $\to$ Rutul. Best per model in bold.}
+\label{tab:llm_rutul}
+\end{table}
+
+% Table 4: LLM dialect→dialect
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{llccc}
+\toprule
+Dialect pair & Condition & BLEU $\uparrow$ & chrF $\uparrow$ & CER $\downarrow$ \\
+\midrule
+\multirow{7}{*}{Rutul $\to$ Dzhilikhur} & no context & \textbf{22.32} / 20.44 & 41.03 / \textbf{44.45} & 0.46 / \textbf{0.43} \\
+ & feature desc. & 21.11 / \textbf{22.31} & 40.24 / \textbf{46.21} & 0.46 / \textbf{0.42} \\
+ & language info & 19.62 / \textbf{20.61} & 38.48 / \textbf{43.49} & 0.48 / \textbf{0.42} \\
+ & top-3 context & \textbf{58.68} / -- & \textbf{77.02} / -- & \textbf{0.19} / -- \\
+ & top-5 context & \textbf{61.91} / -- & \textbf{79.66} / -- & \textbf{0.17} / -- \\
+ & top-$k$ context & -- / \textbf{64.44} & -- / \textbf{82.83} & -- / \textbf{0.17} \\
+ & top-$k$ + feat. desc. & 53.93 / \textbf{71.37} & 74.11 / \textbf{84.85} & 0.23 / \textbf{0.13} \\
+\multirow{5}{*}{Myukhrek $\to$ Dzhilikhur} & no context & 26.13 / \textbf{33.69} & 48.71 / \textbf{59.50} & 0.31 / \textbf{0.25} \\
+ & feature desc. & 28.17 / \textbf{29.32} & 49.94 / \textbf{53.05} & 0.31 / \textbf{0.28} \\
+ & language info & 24.45 / \textbf{31.55} & 47.38 / \textbf{58.49} & 0.34 / \textbf{0.23} \\
+ & top-$k$ context & 48.85 / \textbf{60.10} & 72.42 / \textbf{79.90} & 0.18 / \textbf{0.14} \\
+ & top-$k$ + feat. desc. & 48.62 / \textbf{64.24} & 70.62 / \textbf{81.35} & 0.19 / \textbf{0.13} \\
+\bottomrule
+\end{tabular}
+\caption{LLM dialect $\to$ dialect. GPT / Claude per cell; better value in bold.}
+\label{tab:llm_dialect}
+\end{table}

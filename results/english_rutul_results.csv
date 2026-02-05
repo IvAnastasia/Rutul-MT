@@ -1,0 +1,36 @@
+source,hypothesis,references,BLEU,chrF,CER,n_refs
+a hair,xed,čʼar | čʼar,0.0,0.0,1.0,2
+"brother, brothers","ud, bri",šu šubɞ | šu šubɜ,0.0,5.5556,0.8571,2
+burdock,kd,paˁɢʷolʲ | paqʼʷɞlʲ,0.0,0.0,1.0,2
+chicken,xed,kʼatʼ | kʼatʼ,0.0,0.0,1.0,2
+clay,xed,kʼɞdelʲ | kʼɞdelʲ,0.0,12.3457,0.8333,2
+pleasure,güzgö,kef | kef,0.0,0.0,1.6667,2
+rushlight,güzgö,garǯ | garǯ,0.0,5.9524,1.0,2
+started,kd al,kučʼur | kɨčʼɨr,0.0,5.2083,0.8,2
+to see,xed,hagʷas | hagʷara,0.0,0.0,1.0,2
+"White cows sleep, while black ones eat grass.","gtrd al jii, gtrd gtrd gtri.","ǯagʷardɨ zebɨr saχɨra, lʲiˤχdɨmɨra uqʼ ilera. | ǯagʷardɨbɨr saχɨr a, lʲiˤχdɨmɨra uqʼ ulera.",6.5673,9.5591,0.6977,2
+Eight men built a house.,qasd al jii,mɨjdɨ wɨǧɨnije hɨʔɨrɨ χal. | mɨjdɨ edemijera χal wɨʔɨra.,0.0,7.5123,0.7308,2
+Hot milk.,jid al jii,bikʼerdɨ nek. | bikʼerdɨ nek.,0.0,4.8077,0.8333,2
+The woman became good.,naald al jii,xɨdɨldɨ jiχdɨ rišira | xɨdɨldɨ jiχa rišira | xɨdɨldɨ jiχdɨ rišira | xɨdɨldɨ jiχa rišira,0.0,9.7621,0.6842,4
+Goat,güte,cʼih | cʼij,0.0,0.0,1.3333,2
+Goats,gtte,cʼihe | cʼije,0.0,6.25,0.75,2
+Cow,künstler,zer | zer | zer,0.0,27.8986,2.0,3
+bone,xed,qʼɨrɨb | qʼɨrɨb,0.0,0.0,1.0,2
+ice house,ald al,mɨkɨrdɨ χal | mɨkɨrdɨ χal | mikɨrdɨ χal | mɨkɨrdɨ χal | mɨkɨrdɨ χal | mɨkɨrdɨ χal | mikɨrdɨ χal | mɨkɨrdɨ χal,0.0,9.1691,0.6364,8
+My daughters live in a village.,izd did ala adi.,izdɨ rɨšbe ješemiš duruʔura muˤqʷa | izdɨ rɨšbe ješemiš dɨʔi muˤqʷa,0.0,9.3992,0.7143,2
+sisters,krd,rišijmar | rišijmar,0.0,4.7619,1.0,2
+eagle eye,eagle eye,liqʼɨrdɨ ul | liqʼɨrdɨ ul | liqʼɨrdɨ ul | liqʼɨrdɨ ul,0.0,1.8939,1.0,4
+light,xed,jekʷ | jokʷ,0.0,8.7719,0.75,2
+with a sickle,kd al,arab | arab,0.0,6.25,1.0,2
+shadow,xed,aˤq | aˤqan,0.0,0.0,1.0,2
+I didn't say anything to him.,izd did ala nii.,za hanijde sašin huχur diš | za šešun huχur diš hanijde,0.0,10.9463,0.7308,2
+My car is in the yard.,izd main al jiij.,izdɨ mašin maˤhlida a. | izdɨ mašin maˤhlida gini wiʔi. | izdɨ mašin hajatta a wiʔi. | izdɨ mašin hajatta ani wiʔi.,10.6822,16.8399,0.4286,4
+The boy has an apple in his hands.,izd al jii a,χɨnχɨd χile eč χaj. | χɨnχɨd χile eč χa.,0.0,7.9909,0.6667,2
+"If you can't, don't do it.",qasd al qad qa,leǯaʁuˤre jišijne maʔ.,0.0,4.0161,0.8,1
+"Don't eat yet, the apples will turn red in autumn.",izd ura rii rii.,"sada mɨlʲuʔ, ečbɨr awgustas ire jikisi",0.0,7.1359,0.7568,1
+My car is still in the yard.,izd main ala jiij.,izdɨ mašin hajatta gimaba. | izdɨ mašin šahrida gimaba. | izdɨ mašin hajatta gimaba. | izdɨ mašin šahrida gimaba.,10.6822,15.0691,0.4615,4
+My father is not at home yet.,izd did ala adi.,izdɨ did χala argasdɨš. | izdɨ did χala mardiš. | izdɨ did χala mardiš.,12.7033,24.3112,0.2381,3
+the bread that our mom usually bakes,kd ald a ma,nine (haˤmmiše) haʔad xɨw | nine haʔad xɨw,0.0,5.7393,0.7692,2
+water that is currently boiling,qad qq,xed larsara a | xed larsara ad | xed larsad | bisaʔat larsar ad xed | larsad xed,0.0,7.6579,0.7,5
+water that is about to boil; Guy who is going to buy a car,jigqas jigqas jii,xed larsasna jiʔi,27.5161,13.37,0.75,1
+(average),,,2.0044,7.2992,0.8703,

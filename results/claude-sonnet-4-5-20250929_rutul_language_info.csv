@@ -1,0 +1,39 @@
+source,hypothesis,llm_response,references,BLEU,chrF,CER,n_refs
+a hair,ʃɨχ,ʃɨχ,čʼar | čʼar,0.0,0.0,1.0,2
+"brother, brothers","ʕaˤmːu, ʕaˤmːujar","ʕaˤmːu, ʕaˤmːujar
+
+
+(Note: This is my best approximation based on common Nakh-Daghestanian patterns for kinship terms and plural formation, though I acknowledge significant uncertainty given limited available data on Rutul lexicon.)",šu šubɞ | šu šubɜ,0.0,4.1667,2.0,2
+burdock,ɬʼupʼ,ɬʼupʼ,paˁɢʷolʲ | paqʼʷɞlʲ,0.0,5.4054,0.875,2
+chicken,kˤatˤ,kˤatˤ,kʼatʼ | kʼatʼ,0.0,17.0,0.4,2
+clay,ɬin,ɬin,kʼɞdelʲ | kʼɞdelʲ,0.0,0.0,1.0,2
+pleasure,χošaɬ,χošaɬ,kef | kef,0.0,0.0,1.6667,2
+rushlight,ʃamaˈdan,ʃamaˈdan,garǯ | garǯ,0.0,5.2083,1.75,2
+started,bɨʃalmɨʃ,bɨʃalmɨʃ,kučʼur | kɨčʼɨr,0.0,5.2083,1.0,2
+to see,ɡʷaˈras,ɡʷaˈras,hagʷas | hagʷara,0.0,17.1635,0.6667,2
+"White cows sleep, while black ones eat grass.","ʃːɨrɨd ɡʷɨrɨr jɨqʷɨr, t͡ʃːɨlɨd-sɨ mut͡ʃːɨ rɨkːɨr","[ʃːɨrɨd ɡʷɨrɨr jɨqʷɨr, t͡ʃːɨlɨd-sɨ mut͡ʃːɨ rɨkːɨr]","ǯagʷardɨ zebɨr saχɨra, lʲiˤχdɨmɨra uqʼ ilera. | ǯagʷardɨbɨr saχɨr a, lʲiˤχdɨmɨra uqʼ ulera.",5.693,9.874,0.8444,2
+Eight men built a house.,mɨˈʕɨd ɡʷɨd χɨnˈkʷar ɨˈχɨd,[mɨˈʕɨd ɡʷɨd χɨnˈkʷar ɨˈχɨd],mɨjdɨ wɨǧɨnije hɨʔɨrɨ χal. | mɨjdɨ edemijera χal wɨʔɨra.,0.0,10.9684,0.7692,2
+Hot milk.,ɡʷaχa sɨv,[ɡʷaχa sɨv],bikʼerdɨ nek. | bikʼerdɨ nek.,0.0,1.4881,0.9231,2
+The woman became good.,ɡʷad laχ haˈd͡ʒɨr,[ɡʷad laχ haˈd͡ʒɨr],xɨdɨldɨ jiχdɨ rišira | xɨdɨldɨ jiχa rišira | xɨdɨldɨ jiχdɨ rišira | xɨdɨldɨ jiχa rišira,0.0,8.0321,0.7895,4
+Goat,ʕɨnz,ʕɨnz,cʼih | cʼij,0.0,0.0,1.0,2
+Goats,ʕɨzɨr,ʕɨzɨr,cʼihe | cʼije,0.0,0.0,1.0,2
+Cow,ɡʷet͡ʃ,ɡʷet͡ʃ,zer | zer | zer,0.0,9.2593,1.6667,3
+bone,ɢaˤʁ,ɢaˤʁ,qʼɨrɨb | qʼɨrɨb,0.0,0.0,1.0,2
+ice house,ɡʲid χa,ɡʲid χa,mɨkɨrdɨ χal | mɨkɨrdɨ χal | mikɨrdɨ χal | mɨkɨrdɨ χal | mɨkɨrdɨ χal | mɨkɨrdɨ χal | mikɨrdɨ χal | mɨkɨrdɨ χal,0.0,9.28,0.6364,8
+My daughters live in a village.,zɨ duχturˈbɨr mahalˈda ɡʲakʷˈar,[zɨ duχturˈbɨr mahalˈda ɡʲakʷˈar],izdɨ rɨšbe ješemiš duruʔura muˤqʷa | izdɨ rɨšbe ješemiš dɨʔi muˤqʷa,0.0,10.1942,0.8235,2
+sisters,ɣʷaɬar,ɣʷaɬar,rišijmar | rišijmar,0.0,6.9117,0.75,2
+eagle eye,lɨqʼɨr ɡʷɨl,lɨqʼɨr ɡʷɨl,liqʼɨrdɨ ul | liqʼɨrdɨ ul | liqʼɨrdɨ ul | liqʼɨrdɨ ul,0.0,23.7698,0.4545,4
+light,ʃuˤʕ,ʃuˤʕ,jekʷ | jokʷ,0.0,0.0,1.0,2
+with a sickle,uraɡ-la,uraɡ-la,arab | arab,0.0,23.2675,1.25,2
+shadow,ɬːɨn,ɬːɨn,aˤq | aˤqan,0.0,5.2083,0.8,2
+I didn't say anything to him.,zɨ dɨsːɨ-s ʃɨ-r t͡ʃɨ-d ma-r-ɨ-tʃ,zɨ dɨsːɨ-s ʃɨ-r t͡ʃɨ-d ma-r-ɨ-tʃ,za hanijde sašin huχur diš | za šešun huχur diš hanijde,0.0,5.7471,0.9615,2
+My car is in the yard.,zɨ maʃin hɨdɨ-d-a,[zɨ maʃin hɨdɨ-d-a],izdɨ mašin maˤhlida a. | izdɨ mašin maˤhlida gini wiʔi. | izdɨ mašin hajatta a wiʔi. | izdɨ mašin hajatta ani wiʔi.,14.1272,27.467,0.5,4
+The boy has an apple in his hands.,ɡʷaʃɨ-n χɨl-a-d ħinʃi ɨʃ,[ɡʷaʃɨ-n χɨl-a-d ħinʃi ɨʃ],χɨnχɨd χile eč χaj. | χɨnχɨd χile eč χa.,0.0,11.5976,1.0,2
+"If you can't, don't do it.","haˈd͡ʒɨr maˈd͡ʒɨrba, maˈhɨr","[haˈd͡ʒɨr maˈd͡ʒɨrba, maˈhɨr]",leǯaʁuˤre jišijne maʔ.,0.0,4.0079,1.0455,1
+"Don't eat yet, the apples will turn red in autumn.",haˈla χɨr maˈχa ʃuˈdur qʼɨrˈmɨzɨ duˈwur,[haˈla χɨr maˈχa ʃuˈdur qʼɨrˈmɨzɨ duˈwur],"sada mɨlʲuʔ, ečbɨr awgustas ire jikisi",0.0,8.0633,0.8947,1
+My car is still in the yard.,zɨ maʃina haːle hɨrɨd-a-d,[zɨ maʃina haːle hɨrɨd-a-d],izdɨ mašin hajatta gimaba. | izdɨ mašin šahrida gimaba. | izdɨ mašin hajatta gimaba. | izdɨ mašin šahrida gimaba.,0.0,23.2609,0.6154,4
+My father is not at home yet.,dɨdɨ hɨχːɨd haːle maχːɨr,[dɨdɨ hɨχːɨd haːle maχːɨr],izdɨ did χala argasdɨš. | izdɨ did χala mardiš. | izdɨ did χala mardiš.,0.0,12.8056,0.7143,3
+the bread that our mom usually bakes,ʒiˈmɨʃ ʃɨˈdɨr ɡaˈla ʔiˈʃin χɨˈrɨd,[ʒiˈmɨʃ ʃɨˈdɨr ɡaˈla ʔiˈʃin χɨˈrɨd],nine (haˤmmiše) haʔad xɨw | nine haʔad xɨw,0.0,9.8917,1.12,2
+water that is currently boiling,hɨnɨ ɡʷaˈla qʼaˈraqʼ jaˈd͡ʒɨr xɨn,[hɨnɨ ɡʷaˈla qʼaˈraqʼ jaˈd͡ʒɨr xɨn],xed larsara a | xed larsara ad | xed larsad | bisaʔat larsar ad xed | larsad xed,0.0,12.7267,1.1429,5
+water that is about to boil; Guy who is going to buy a car,ʁʷalasːes χinːi jad; maʃin alqʼas χinːi adəm,[ʁʷalasːes χinːi jad; maʃin alqʼas χinːi adəm],xed larsasna jiʔi,0.0,12.8932,2.0588,1
+(average),,,,0.5829,8.849,1.0035,

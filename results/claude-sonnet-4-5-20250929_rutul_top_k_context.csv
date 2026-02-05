@@ -1,0 +1,36 @@
+source,hypothesis,llm_response,references,BLEU,chrF,CER,n_refs
+a hair,micʼ,micʼ,čʼar | čʼar,0.0,6.25,1.0,2
+"brother, brothers","šu, šudar","šu, šudar",šu šubɞ | šu šubɜ,27.5161,16.5913,0.5714,2
+burdock,durduk,durduk,paˁɢʷolʲ | paqʼʷɞlʲ,0.0,0.0,1.0,2
+chicken,kʼatʼɨr,kʼatʼɨr,kʼatʼ | kʼatʼ,0.0,86.5554,0.4,2
+clay,ɬin,ɬin,kʼɞdelʲ | kʼɞdelʲ,0.0,0.0,1.0,2
+pleasure,xoʃ,xoʃ,kef | kef,0.0,0.0,1.0,2
+rushlight,čɨraɣ,čɨraɣ,garǯ | garǯ,0.0,11.9048,1.0,2
+started,kɨwčʼna,kɨwčʼna,kučʼur | kɨčʼɨr,0.0,17.1635,0.5,2
+to see,hagudɨs,hagudɨs,hagʷas | hagʷara,0.0,21.1337,0.5,2
+"White cows sleep, while black ones eat grass.","ǯagʷardɨr sɨwχɨrar, lʲiˤχdɨdire uqʼ ilerar.","ǯagʷardɨr sɨwχɨrar, lʲiˤχdɨdire uqʼ ilerar.","ǯagʷardɨ zebɨr saχɨra, lʲiˤχdɨmɨra uqʼ ilera. | ǯagʷardɨbɨr saχɨr a, lʲiˤχdɨmɨra uqʼ ulera.",7.4924,51.8088,0.2558,2
+Eight men built a house.,mɨjer wɨǧɨldɨ χal haʔas,mɨjer wɨǧɨldɨ χal haʔas,mɨjdɨ wɨǧɨnije hɨʔɨrɨ χal. | mɨjdɨ edemijera χal wɨʔɨra.,12.4402,25.4963,0.5926,2
+Hot milk.,nek bikʼerda,nek bikʼerda,bikʼerdɨ nek. | bikʼerdɨ nek.,30.3265,55.5656,0.7692,2
+The woman became good.,xɨdɨldɨ jiχdɨ ɢaˁra,xɨdɨldɨ jiχdɨ ɢaˁra,xɨdɨldɨ jiχdɨ rišira | xɨdɨldɨ jiχa rišira | xɨdɨldɨ jiχdɨ rišira | xɨdɨldɨ jiχa rišira,55.0321,64.4741,0.2,4
+Goat,cʼe,cʼe,cʼih | cʼij,0.0,29.4613,0.5,2
+Goats,ʁʷac'ar,ʁʷac'ar,cʼihe | cʼije,0.0,3.7037,1.4,2
+Cow,ɡʷed,ɡʷed,zer | zer | zer,0.0,10.4167,1.0,3
+bone,ʁaˤrˤ,ʁaˤrˤ,qʼɨrɨb | qʼɨrɨb,0.0,3.4483,0.8333,2
+ice house,ʁaˁrχad fam,ʁaˁrχad fam,mɨkɨrdɨ χal | mɨkɨrdɨ χal | mikɨrdɨ χal | mɨkɨrdɨ χal | mɨkɨrdɨ χal | mɨkɨrdɨ χal | mikɨrdɨ χal | mɨkɨrdɨ χal,0.0,10.1852,0.8182,8
+My daughters live in a village.,zɨ rɨšbe muˁɢad jiʔi.,zɨ rɨšbe muˁɢad jiʔi.,izdɨ rɨšbe ješemiš duruʔura muˤqʷa | izdɨ rɨšbe ješemiš dɨʔi muˤqʷa,10.6822,23.7524,0.6,2
+sisters,rixɨr,rixɨr,rišijmar | rišijmar,0.0,11.2352,0.625,2
+eagle eye,lekʼ ula,lekʼ ula,liqʼɨrdɨ ul | liqʼɨrdɨ ul | liqʼɨrdɨ ul | liqʼɨrdɨ ul,0.0,9.0768,0.6364,4
+light,jok,jok,jekʷ | jokʷ,0.0,68.8623,0.25,2
+with a sickle,uraχ-li,uraχ-li,arab | arab,0.0,17.8303,1.25,2
+shadow,sɨjɨr,sɨjɨr,aˤq | aˤqan,0.0,0.0,1.0,2
+I didn't say anything to him.,zɨ hɨsɨs hiči ʔardiš.,zɨ hɨsɨs hiči ʔardiš.,za hanijde sašin huχur diš | za šešun huχur diš hanijde,0.0,13.7751,0.6538,2
+My car is in the yard.,izdɨ mašin gidiš hajatta.,izdɨ mašin gidiš hajatta.,izdɨ mašin maˤhlida a. | izdɨ mašin maˤhlida gini wiʔi. | izdɨ mašin hajatta a wiʔi. | izdɨ mašin hajatta ani wiʔi.,23.6435,57.5667,0.5,4
+The boy has an apple in his hands.,χɨnχɨd χile eč χa.,χɨnχɨd χile eč χa.,χɨnχɨd χile eč χaj. | χɨnχɨd χile eč χa.,100.0,100.0,0.0,2
+"If you can't, don't do it.","ɨšɨdɨš zer-na, maˤʁ","ɨšɨdɨš zer-na, maˤʁ",leǯaʁuˤre jišijne maʔ.,0.0,8.6378,0.8182,1
+"Don't eat yet, the apples will turn red in autumn.","hali xɨr maʔ, ečbɨr xɨzanda ire ruʔura","hali xɨr maʔ, ečbɨr xɨzanda ire ruʔura","sada mɨlʲuʔ, ečbɨr awgustas ire jikisi",12.2231,24.855,0.5526,1
+My car is still in the yard.,izdɨ mašin naʁa hajatta gini.,izdɨ mašin naʁa hajatta gini.,izdɨ mašin hajatta gimaba. | izdɨ mašin šahrida gimaba. | izdɨ mašin hajatta gimaba. | izdɨ mašin šahrida gimaba.,19.3049,63.4074,0.3462,4
+My father is not at home yet.,izdɨ did χala argasdɨš.,izdɨ did χala argasdɨš.,izdɨ did χala argasdɨš. | izdɨ did χala mardiš. | izdɨ did χala mardiš.,100.0,100.0,0.0,3
+the bread that our mom usually bakes,ʒiɣa nine ʔaˤdat-li naʁa xɨw,ʒiɣa nine ʔaˤdat-li naʁa xɨw,nine (haˤmmiše) haʔad xɨw | nine haʔad xɨw,12.7033,25.7,0.64,2
+water that is currently boiling,xɨd ɡaˁla qʼaˁrqʼaˁr-da,xɨd ɡaˁla qʼaˁrqʼaˁr-da,xed larsara a | xed larsara ad | xed larsad | bisaʔat larsar ad xed | larsad xed,0.0,13.3797,0.8571,5
+water that is about to boil; Guy who is going to buy a car,xed larsasi; gadijes mašin luwšus jigar a,xed larsasi; gadijes mašin luwšus jigar a,xed larsasna jiʔi,5.5224,44.1182,1.5882,1
+(average),,,,12.2614,29.3046,0.6958,

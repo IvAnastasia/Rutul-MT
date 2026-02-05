@@ -1,0 +1,68 @@
+source,hypothesis,llm_response,references,BLEU,chrF,CER,n_refs
+ür,üʔür,üʔür,üʔür,100.0,100.0,0.0,1
+netʼ,netʼ,netʼ,netʼ | netʼʲ,100.0,100.0,0.0,2
+gülekʲ,χilekʷ,χilekʷ,χilekʷ,100.0,100.0,0.0,1
+nüšɨj,nüšɨj,nüšɨj,nüšej,0.0,32.6667,0.2,1
+ɢaš,ɢaš,ɢaš,ɢač,0.0,38.8889,0.3333,1
+maxʷ,maf,maf,max | maxʷ | maf,100.0,100.0,0.0,3
+nek,näk,näk,nek,0.0,22.2222,0.3333,1
+düzdɨ,duzdɨ,duzdɨ,duzdɨ,100.0,100.0,0.0,1
+urdegʲ,urdeɣʲ,urdeɣʲ,urdej,0.0,51.3193,0.4,1
+ürdägʲ,urdaɣʲ,urdaɣʲ,urdej,0.0,27.3204,0.6,1
+ajšere hargʷa rɨʔɨri rɨš.,nina ʁarʁʷa harɨrʔa rɨš.,nina ʁarʁʷa harɨrʔa rɨš.,nina zas ǯidɨ rɨš ʁarʁʷa harɨrʔa. | nina zas ǯidɨ rɨš ʁarʁʷarɨrʔa.,18.0076,54.2935,0.5152,2
+raχ,raχa,raχa,jaχa | jaχ,0.0,47.9167,0.25,2
+"ǯagʷardɨ sɨwχɨra, lʲiˤχdɨdire uqʼ ilera.","ǯagʷardɨ sabχura, lʲiˤχdɨjir uqʼ ilera.","ǯagʷardɨ sabχura, lʲiˤχdɨjir uqʼ ilera.","ǯagʷardɨ sabχura, lʲiˤχdɨjir uqʼ ilera. | ǯagʷardɨ sabχɨr a, lʲiˤχdɨjir uqʼ iler a.",100.0,100.0,0.0,2
+šura riši reše rɨʔɨri.,šura riši rešes hawɨrʔa.,šura riši rešes hawɨrʔa.,šura riši rešes hawɨrʔa. | šura riši mažbɨr harɨri rešes.,100.0,100.0,0.0,2
+χaldɨ begede χuk χa,χalda ʁana χuk χa,χalda ʁana χuk χa,χalda ʁana χuk | χalda lipxura χuk,59.4604,95.8516,0.2143,2
+χaldɨ bejda  χuk χa,χalda ʁana χuk χa,χalda ʁana χuk χa,χalda ʁana χuk | χalda lipxura χuk,59.4604,95.8516,0.2143,2
+bikʼerdɨ xʲed,bikʼerdɨ xʲed,bikʼerdɨ xʲed,bikʼerdɨ xed | bikʼerdɨ xʲed,100.0,100.0,0.0,2
+was allahara kʲümegʲ hɨʔɨxʲ jaʔallah!,was allah kumag jišij jaʔallah!,was allah kumag jišij jaʔallah!,was allah kumag jišij! | was allahar kumaǧ hapʼɨj!,53.7285,86.3347,0.4091,2
+wijaʔ zada χɨl,zas meʔqa χɨl,zas meʔqa χɨl,zas meʔqa χɨl | χɨl jiaʔ zas | maʔawaka izdɨ ruška | maʔawaka zaddɨ ruška,100.0,100.0,0.0,4
+"ha ǯiqʼiradʔijden, ha jexʷan jikisij.","had ǯiqʼirijdena, hamɨ žexʷan jikɨsij.","had ǯiqʼirijdena, hamɨ žexʷan jikɨsij.","had ǯiqʼirijdena, hamɨ žexʷan jikɨsij. | ejer had ǯiqʼirajdena, had žexʷan hɨkɨsij.",100.0,100.0,0.0,2
+"zaχda mašin ajdin, za wɨ qɨgasij.","zaχdɨ mašin ajdena, za wɨ gɨrgasij.","zaχdɨ mašin ajdena, za wɨ gɨrgasij.","zaχdɨ mašin ajdena, za wɨ gɨrgasij. | zaχda mašin ajdena, zad wɨ qɨgasij.",100.0,100.0,0.0,2
+xɨdɨldɨ jiχdɨ riʔi,xɨdildɨ hɨχdɨ riʔi,xɨdildɨ hɨχdɨ riʔi,xɨdildɨ hɨχdɨ riʔi | xɨdɨldɨ hɨχa riʔi | xɨdɨldɨ hɨχ riʔi | xɨdɨldɨ hɨχdɨ riʔi,100.0,100.0,0.0,4
+gɨt luwkur a ustʼulad qʼanaxde,get iskʼamad saʔna aw subqʼura,get iskʼamad saʔna aw subqʼura,get iskʼamad saʔna aw subqʼura,100.0,100.0,0.0,1
+kʼatʼɨrdɨ cʼɨs,kʼatʼɨrdɨ cʼɨs,kʼatʼɨrdɨ cʼɨs,kʼatʼirdɨ,0.0,41.3251,0.6667,1
+nin didɨqa jiχdɨ riʔi,nin dɨdɨla hɨχdɨ,nin dɨdɨla hɨχdɨ,nin dɨdɨla hɨχdɨ | did ninɨqaʔ hɨχdɨ | nin hɨχarɨ didɨla | ǯiʒe hɨχdɨri gagajila | ǯiʒe hɨχdɨri gagajiχda,100.0,100.0,0.0,5
+nin jɨχa riʔi didɨla,nin dɨdɨla hɨχdɨ,nin dɨdɨla hɨχdɨ,nin dɨdɨla hɨχdɨ | did ninɨqaʔ hɨχdɨ | nin hɨχarɨ didɨla | ǯiʒe hɨχdɨri gagajila | ǯiʒe hɨχdɨri gagajiχda,100.0,100.0,0.0,5
+nin jiχdɨ riʔi didɨːla,nin dɨdɨla hɨχdɨ,nin dɨdɨla hɨχdɨ,nin dɨdɨla hɨχdɨ | did ninɨqaʔ hɨχdɨ | nin hɨχarɨ didɨla | ǯiʒe hɨχdɨri gagajila | ǯiʒe hɨχdɨri gagajiχda,100.0,100.0,0.0,5
+nin jiχdɨ ri didɨqaʔ,nin dɨdɨla hɨχdɨ,nin dɨdɨla hɨχdɨ,nin dɨdɨla hɨχdɨ | did ninɨqaʔ hɨχdɨ | nin hɨχarɨ didɨla | ǯiʒe hɨχdɨri gagajila | ǯiʒe hɨχdɨri gagajiχda,100.0,100.0,0.0,5
+izdɨ rɨšbe ješemiš duruʔura muˤqʷa,izdɨ rɨšɨb ana di duruʔura,izdɨ rɨšɨb ana di duruʔura,izdɨ rɨšib ana di ǯilixure,23.6435,42.0986,0.2692,1
+izdɨ kanʼtɨxʷan,izdɨ kantʼɨ rubgura,izdɨ kantʼɨ rubgura,izdɨ kantʼɨ rubgura | izdɨ kantʼɨxʷan | izdɨ kantʼixʷan | izdɨ kantʼɨixʷan | izdɨ kantʼɨifan | izdɨ kantʼ,100.0,100.0,0.0,6
+izdɨ tɨla,izdɨ tɨla,izdɨ tɨla,izdɨ tɨla,100.0,100.0,0.0,1
+ma tangabɨr leša! ma was xɨw!,ma tangabɨr! ma was xɨw!,ma tangabɨr! ma was xɨw!,ma šehibɨr! ma was xɨw! | ma laša šejibɨr! ma was xɨw!,64.3459,65.1311,0.2174,2
+kantʼ šud,kantʼ šudɨ,kantʼ šudɨ,šud kantʼ | kantʼ šud | šud kantʼixʷan | šud kantʼikʷan,50.0,96.1732,0.1111,4
+šud kantʼɨxʷan,šud kantʼɨfan,šud kantʼɨfan,šud kantʼ | kantʼ šud | šud kantʼixʷan | šud kantʼikʷan,50.0,86.6341,0.2143,4
+sikal gɨjʁare.,had sikal gewɨrgara.,had sikal gewɨrgara.,had sikal gewɨrgara. | had sikal gejʁara.,100.0,100.0,0.0,2
+χalbɨr,χalbɨr,χalbɨr,χalbɨr,100.0,100.0,0.0,1
+jiggana ješixʲ,sat ješej,sat ješej,sat ješej | hɨggan ješej | hɨggan rešej,100.0,100.0,0.0,3
+didnänin mexʲtebe dɨqʼɨxʲ,χaldɨ janda lewirqʼana wiʔi χuk,χaldɨ janda lewirqʼana wiʔi χuk,χaldɨ janda lewirqʼana wiʔi χuk | didnɨnin dɨqʼa mixʲtaba | sat didnin mixʲtab dɨqʼaj,100.0,100.0,0.0,3
+jigara luzuxʲ,sat subqʼaj,sat subqʼaj,sat luzaj | hɨggan luzaj,50.0,21.2675,0.4444,2
+Rasula luwka wɨʔɨr zer.,rasula luwka hapɨr zer,rasula luwka hapɨr zer,rasula zer luwka hapɨr.,29.588,67.4665,0.3478,1
+rasuldaː jišir diš ha qʼʷab laʔ lüwšus,rasuldaː jišir diš qʼʷab laʔ lüwšus,rasuldaː jišir diš qʼʷab laʔ lüwšus,rasuldaː duχul laʔ wičʼir diš | rasuldaː ʁaʔ kʲaʁapʼir duχul wišir diš,10.6822,40.315,0.6842,2
+rasulašdɨbɨr,rasulqun,rasulqun,rasulqun,100.0,100.0,0.0,1
+χɨnɨχna zɨ mɨqʼlana sarχarij.,χɨniχna zɨ mɨqʼlana saχarij.,χɨniχna zɨ mɨqʼlana saχarij.,χɨniχna manqʼana saχarij. | χɨniχna zɨ qulajna sarχar dɨš i.,23.6435,64.1514,0.24,2
+balʁura lьuwʔuri dɨd,balʁura,balʁura,balʁura | balʁur,100.0,100.0,0.0,2
+baluʁ,baluʁ,baluʁ,baluʁ,100.0,100.0,0.0,1
+zadaː jaχɨri čaška,izdɨ stakan waχɨra,izdɨ stakan waχɨra,izdɨ stakan waχɨra | zadda stakan waχɨra | izdɨ čaška jaxɨri | zadda čaška jaχɨri | izdɨ jaχɨri čaška | zadda jaχiri čaška,100.0,100.0,0.0,6
+zada čaška jaχɨr,izdɨ stakan waχɨra,izdɨ stakan waχɨra,izdɨ stakan waχɨra | zadda stakan waχɨra | izdɨ čaška jaxɨri | zadda čaška jaχɨri | izdɨ jaχɨri čaška | zadda jaχiri čaška,100.0,100.0,0.0,6
+za hanijde sašin huχur diš,zad hanuda sašin huxur diš,zad hanuda sašin huxur diš,zad hanuda sašun huxur diš,30.2138,81.1344,0.0385,1
+za wɨ jetesɨ!,za wɨ jetasɨ!,za wɨ jetasɨ!,za wɨ jetasɨ! | zad wɨ jetasɨ! | zad wɨ jetas! | za wɨ jetas!,100.0,100.0,0.0,4
+izdɨ šu maˤʔlim jiʔi.,izdɨ šu maˤʔlim i.,izdɨ šu maˤʔlim i.,izdɨ šu maˤʔlim i. | izdɨ šu maˤʔlim jiʔi. | izdɨ šu maˤʔlim i jiʔi.,100.0,100.0,0.0,3
+masalɨχda šikil ki.,maslɨk šikɨl kinawi.,maslɨk šikɨl kinawi.,maslɨk kinawi šikɨl. | maslɨk ki šikɨl.,22.5901,59.2559,0.5,2
+izdɨ mašin jisdɨ wiʔij.,izdɨ mašin jisdɨ wiʔij.,izdɨ mašin jisdɨ wiʔij.,izdɨ mašin jisdɨ wiʔij.,100.0,100.0,0.0,1
+riš duχtur,hiš duχtur,hiš duχtur,hiš duχtur,100.0,100.0,0.0,1
+hanije huxur düzene,heminura huxuri duzdɨ,heminura huxuri duzdɨ,heminura huxuri duzdɨ | hanur duzdɨ huxuri | hanur duzan huxuri,100.0,100.0,0.0,3
+izdɨ did heleki χala a.,izdɨ did ǯamara χale.,izdɨ did ǯamara χale.,izdɨ did ǯamara χale. | izdɨ did mara χale. | izdɨ did χal mara. | izdɨ did χal amara. | izdɨ did χal ǯamara. | izdɨ did maranaji χale. | izdɨ did ǯamaranaji χale.,100.0,100.0,0.0,7
+izdɨ nin χala argasɨ.,izdɨ nin χal argasɨ,izdɨ nin χal argasɨ,izdɨ nin χal mara. | izdɨ nin χal ǯamara. | izdɨ nin χal ǯamaranari. | izdɨ nin χal maranari. | izdɨ nin χal amara.,46.3078,65.5477,0.2222,5
+bisa huʁal huʁar adiš.,ʁijʁa huʁal huʁar adiš.,ʁijʁa huʁal huʁar adiš.,ʁijʁa huʁal huʁar adiš. | hamɨʔ huʁal huʁaradiš.,100.0,100.0,0.0,2
+bɨga zad wezesi zer.,paga zad zer wezasdɨ wi.,paga zad zer wezasdɨ wi.,paga zad zer wezasdɨ wi. | paga zad zer wezasɨ. | paga zad zer wezasi.,100.0,100.0,0.0,3
+xed larsɨr a,larsɨr ad xed,larsɨr ad xed,larsɨr ad xed | larsɨd xed,100.0,100.0,0.0,2
+nine (haˤmmiše) haʔad xɨw,xɨw nine haˤmmiše haʔad,xɨw nine haˤmmiše haʔad,xɨw nine haˤmmiše haʔad | xɨw hammiše haʔadkaldɨ nine,100.0,100.0,0.0,2
+bisaʔat larsar ad xed,bisaʔat larsar a xed,bisaʔat larsar a xed,xed larsar a | xed larsad | larsarad xed | larsad xed,35.3553,58.1248,0.8333,4
+gadijes mašin luwšus jigar a,gada mašin lapšus jigar a,gada mašin lapšus jigar a,gada mašin lapšus hɨgad | gada mašin lapšusdɨ ji | gada mašin lapšusdɨ | mašin lapšusdɨ gada,39.7635,81.4764,0.2174,4
+hanije haˤmmiše huxʷaʔara jak qʼel kidišne,heminura hammiše jek huxʷaʔaraji qʼel kidišna,heminura hammiše jek huxʷaʔaraji qʼel kidišna,heminura hammiše jek huxaʔaraji qʼel kidišna | hanur hammiše huxaraj jek qʼel kidišna,37.9918,92.4097,0.0227,2
+hanije wezɨr zer,minura zer wezɨr,minura zer wezɨr,minura zer wezɨra | hanur zer wižɨra,55.0321,93.3684,0.0588,2
+nine zer wezere marana riʔi.,nina halaki zer wezar ǯamarana riʔi,nina halaki zer wezar ǯamarana riʔi,nina halaki zer wezar ǯamara. | nina halaki zer wezar mara. | nin zer wezar mamara. | nin zer wezar mara. | nin zer wezar ǯamara.,50.8133,91.4472,0.2414,5
+did naʁa qirqʼɨraj.,did naʔʁa qirqʼɨraj.,did naʔʁa qirqʼɨraj.,did naʔʁa qirqʼɨri. | did naʔʁa qirqʼɨr. | did naʔʁa qirqʼɨraj.,100.0,100.0,0.0,3
+(average),,,,71.3731,84.8484,0.1333,

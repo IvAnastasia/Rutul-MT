@@ -1,0 +1,45 @@
+source,hypothesis,llm_response,references,BLEU,chrF,CER,n_refs
+a hair,čʼar,čʼar,čʼar | čʼar,100.0,100.0,0.0,2
+"brother, brothers","šu, šübä","šu, šübä",šu šubɞ | šu šubɜ,27.5161,13.9582,0.4286,2
+burdock,paɢʷal,paɢʷal,paˁɢʷolʲ | paqʼʷɞlʲ,0.0,16.0165,0.375,2
+chicken,kʼatʼ,kʼatʼ,kʼatʼ | kʼatʼ,100.0,100.0,0.0,2
+clay,kʼedːal,kʼedːal,kʼɞdelʲ | kʼɞdelʲ,0.0,14.6825,0.5714,2
+pleasure,kexʷ,kexʷ,kef | kef,0.0,36.0082,0.6667,2
+rushlight,garǯ,garǯ,garǯ | garǯ,100.0,100.0,0.0,2
+started,kučʼur,kučʼur,kučʼur | kɨčʼɨr,100.0,100.0,0.0,2
+to see,ʁoɢʷas,ʁoɢʷas,hagʷas | hagʷara,0.0,19.1667,0.5,2
+"White cows sleep, while black ones eat grass.","ʃːɨˤd χɨrɨr ɨˤχɨr, qːɨˤl-dɨr-ɨ mic χɨr","ʃːɨˤd χɨrɨr ɨˤχɨr, qːɨˤl-dɨr-ɨ mic χɨr
+
+
+(Note: This is my best attempt at the translation based on the linguistic context provided, though I acknowledge significant uncertainty about the exact forms in Rutul.)","ǯagʷardɨ zebɨr saχɨra, lʲiˤχdɨmɨra uqʼ ilera. | ǯagʷardɨbɨr saχɨr a, lʲiˤχdɨmɨra uqʼ ulera.",5.693,12.7259,0.6667,2
+Eight men built a house.,mɨjedɨ wɨǧɨldɨjer xɨnɨ ʁʷanɨ,mɨjedɨ wɨǧɨldɨjer xɨnɨ ʁʷanɨ,mɨjdɨ wɨǧɨnije hɨʔɨrɨ χal. | mɨjdɨ edemijera χal wɨʔɨra.,0.0,28.4862,0.5,2
+Hot milk.,wirikʼedɨ nek,wirikʼedɨ nek,bikʼerdɨ nek. | bikʼerdɨ nek.,30.3265,40.4672,0.3846,2
+The woman became good.,ɡʷadi laχ-a ha-di,ɡʷadi laχ-a ha-di,xɨdɨldɨ jiχdɨ rišira | xɨdɨldɨ jiχa rišira | xɨdɨldɨ jiχdɨ rišira | xɨdɨldɨ jiχa rišira,0.0,8.0321,0.7895,4
+Goat,cʼihʲ,cʼihʲ,cʼih | cʼij,0.0,91.3677,0.25,2
+Goats,cʼiher,cʼiher,cʼihe | cʼije,0.0,92.4479,0.2,2
+Cow,zer,zer,zer | zer | zer,100.0,100.0,0.0,3
+bone,ɢaˁra,ɢaˁra,qʼɨrɨb | qʼɨrɨb,0.0,3.4483,0.8333,2
+ice house,ɡʷɨrɨrdɨ xɨnɨ,ɡʷɨrɨrdɨ xɨnɨ,mɨkɨrdɨ χal | mɨkɨrdɨ χal | mikɨrdɨ χal | mɨkɨrdɨ χal | mɨkɨrdɨ χal | mɨkɨrdɨ χal | mikɨrdɨ χal | mɨkɨrdɨ χal,0.0,19.5543,0.6364,8
+My daughters live in a village.,zɨ rɨšbɨr xɨnɨd qɨʁɨd ʁɨrɨdɨr,"zɨ rɨšbɨr xɨnɨd qɨʁɨd ʁɨrɨdɨr
+
+
+(Note: This is my best attempt based on limited information about Rutul grammar and lexicon. The plural marker -bɨr is used based on the feature description, though the exact dialect and other grammatical elements are uncertain.)",izdɨ rɨšbe ješemiš duruʔura muˤqʷa | izdɨ rɨšbe ješemiš dɨʔi muˤqʷa,0.0,14.8478,0.7333,2
+sisters,rišijmar,rišijmar,rišijmar | rišijmar,100.0,100.0,0.0,2
+eagle eye,lɨqɨrdɨ ɡʷa,lɨqɨrdɨ ɡʷa,liqʼɨrdɨ ul | liqʼɨrdɨ ul | liqʼɨrdɨ ul | liqʼɨrdɨ ul,0.0,22.1032,0.4545,4
+light,ɨʃɨq,ɨʃɨq,jekʷ | jokʷ,0.0,0.0,1.0,2
+with a sickle,uraχ-di,uraχ-di,arab | arab,0.0,17.8303,1.25,2
+shadow,ɬin,ɬin,aˤq | aˤqan,0.0,7.2464,0.8,2
+I didn't say anything to him.,zɨ hɨjɨsda hiʃ ʁajbɨr,zɨ hɨjɨsda hiʃ ʁajbɨr,za hanijde sašin huχur diš | za šešun huχur diš hanijde,0.0,10.298,0.7308,2
+My car is in the yard.,zɨ maʃin hɨdɨ-d a-na-r,zɨ maʃin hɨdɨ-d a-na-r,izdɨ mašin maˤhlida a. | izdɨ mašin maˤhlida gini wiʔi. | izdɨ mašin hajatta a wiʔi. | izdɨ mašin hajatta ani wiʔi.,12.4402,27.4671,0.5385,4
+The boy has an apple in his hands.,ɡaˈla-di-s χinˈtʃi-bi ɡuˈlɨ-r χa,ɡaˈla-di-s χinˈtʃi-bi ɡuˈlɨ-r χa,χɨnχɨd χile eč χaj. | χɨnχɨd χile eč χa.,12.4402,9.4752,1.3684,2
+"If you can't, don't do it.",ʤuhaˈdɨr maˈʔa,[ʤuhaˈdɨr maˈʔa],leǯaʁuˤre jišijne maʔ.,0.0,6.3234,0.7727,1
+"Don't eat yet, the apples will turn red in autumn.","maχˤa, hɨnts'ɨ χinɨr bɨχɨd ɡʷɨχɨr ʁuˤd","maχˤa, hɨnts'ɨ χinɨr bɨχɨd ɡʷɨχɨr ʁuˤd","sada mɨlʲuʔ, ečbɨr awgustas ire jikisi",6.5673,8.1124,0.8158,1
+My car is still in the yard.,dɨzɨ maʃin hɨrkʼ-a-d maba-na b-iʔi,dɨzɨ maʃin hɨrkʼ-a-d maba-na b-iʔi,izdɨ mašin hajatta gimaba. | izdɨ mašin šahrida gimaba. | izdɨ mašin hajatta gimaba. | izdɨ mašin šahrida gimaba.,10.6822,32.0082,0.7692,4
+My father is not at home yet.,zɨ dada xɨnɨχ mardiš,zɨ dada xɨnɨχ mardiš,izdɨ did χala argasdɨš. | izdɨ did χala mardiš. | izdɨ did χala mardiš.,12.4402,29.4402,0.4762,3
+the bread that our mom usually bakes,ʃindi nanaˤ ɡʷaˤd χɨbɨs,[ʃindi nanaˤ ɡʷaˤd χɨbɨs],nine (haˤmmiše) haʔad xɨw | nine haʔad xɨw,0.0,10.1058,0.8,2
+water that is currently boiling,xɨnˤ ɡʷaˁrɨd jad,"xɨnˤ ɡʷaˁrɨd jad
+
+
+(Note: This is my best attempt at constructing the phrase based on general Nakh-Daghestanian linguistic patterns, where ""xɨnˤ"" represents water, ""ɡʷaˁrɨd"" would be the imperfective participle meaning ""boiling"" with the attributive marker -d, and ""jad"" represents the demonstrative/temporal marker for ""currently/that"".)",xed larsara a | xed larsara ad | xed larsad | bisaʔat larsar ad xed | larsad xed,0.0,11.8525,0.7619,5
+water that is about to boil; Guy who is going to buy a car,ɡʷalabɨrɨdɨ jad; maʃin qʼaradɨ adəm,ɡʷalabɨrɨdɨ jad; maʃin qʼaradɨ adəm,xed larsasna jiʔi,0.0,10.1802,1.6471,1
+(average),,,,21.1208,35.6957,0.58,

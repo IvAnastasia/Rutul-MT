@@ -1,0 +1,38 @@
+source,hypothesis,references,BLEU,chrF,CER,n_refs
+hazelnut,hanow,findiqʼ | findiqʼ,0.0,3.4483,0.8333,2
+burdock,jiqrd,máɢʷal | paˁɢʷal | paˁɢʷal,0.0,0.0,1.0,3
+ceiling,xed,ɢoʋ | ɢoʋ,0.0,0.0,1.0,2
+clay,nad,kʼedːal | čʼedːal,0.0,14.4928,0.8,2
+"collective work of a village, used to happen in the old days","kollektive Arbeit eines Dorfes, wrde in den alten Tagen",mel | mel,0.0,5.6497,17.6667,2
+poison,xed,oʋʁu | oʋʁu,0.0,0.0,1.0,2
+rushlight,jizrd,garǯ | garǯ,0.0,5.9524,1.0,2
+started,ud,kǘčʼus | küčʼus,0.0,11.3636,0.8,2
+tar,tar,bekʼʲ | bekʼʲ,0.0,0.0,1.0,2
+run,xed,jaχa,0.0,8.7719,1.0,1
+gate,trd,darwazi | darwazi,0.0,10.7527,0.8571,2
+Eyes,ud,ulabɨr | ulab,0.0,13.8889,0.75,2
+The woman became good.,izd al jii,xɨdɨldɨ rišira hɨχa | xɨdɨldɨ hɨχdɨ rišira | xɨdɨldɨ hɨχa rišira,0.0,6.5789,0.6842,3
+whip,künstler,ɢamči | ɢamči,0.0,0.0,1.6,2
+Goat,ud,cʼih | cʼih,0.0,0.0,1.0,2
+Goats,kad,cʼuhuler | cʼiher | cʼuhuler | cʼiher,0.0,0.0,1.0,4
+Cow,kad,zer | zʲer,0.0,0.0,1.0,2
+bone,xed,qʼɨrɨb | qʼɨrɨb,0.0,0.0,1.0,2
+piece of fat,qad,maʔaldɨ | maʔaldɨ | maʔaldɨ | maʔaldɨ,0.0,12.3457,0.6667,4
+daughters,ald,rišbe,0.0,0.0,1.0,1
+My sisters live in the village.,izd nin al jii.,izdɨ rišijmar ješemiš duruʔura muˤɢʷa,0.0,6.8364,0.7429,1
+She is the most beautiful girl in the village.,izd al jiid jii.,had haːsa batʼrad rɨs riʔi muɢʷaˤ. | had samɨj batʼrad rɨš riʔi muɢʷaˤ.,7.1605,7.1544,0.7,2
+axes,xed,baltabɨr,0.0,0.0,1.0,1
+The fish ate the fly.,qad qad al,balʁura | balʁura | balʁura | balʁura | balʁura,0.0,9.6328,1.1429,5
+The fish ate the flies.,qad ald al,balʁumaše | balʁumaše | balʁumaš | balʁumaše | balʁumaše | balʁumaš | balʁumaše | balʁumaše | balʁumaš,0.0,8.631,1.0,9
+The old teach the young.,izd al jiij.,qʼasdɨbiše kʼɨʔdɨbɨr χar daʔara | qʼasdɨbiše ǯehiler χaˤr daʔara | qʼasdɨbiše kʼɨʔdɨbɨr χar daʔara,0.0,5.5423,0.8148,3
+eyebrows,ad,ɢačildɨ | ɢačilɨ | ɢačildɨ | ɢačilɨ,0.0,16.6667,0.7143,4
+My father was at home. My car was in the yard.,izd did ala a. izd main rigida a.,izdɨ did χala ani jiʔij. izdɨ mašin maˤhlije ginij.,4.9969,20.1246,0.449,1
+"There is a painting on the wall. The boy has an apple in his hands. Behind the house, there is another house.",izd al al jii. izd al jii al a. izd al al jii.,masalɨk šikɨl ki. χɨnχɨd χile eč χa. χaldi jiqʼaχda maddɨ χal jiʔi.,5.8166,16.9563,0.5846,1
+The apples have already turned red.,ad al rur.,ečbɨr ira hišira | ečbɨr ira hišira,0.0,5.2083,0.8125,2
+The apples fell without reddening.,ada riid rii.,"ečbɨr saʔ sečur, ira ǯišir",0.0,7.0175,0.72,1
+He always tells the truth.,rii qada al qada,hanowa haˤmmiše düzdɨ iχtilet haʔara | düzdɨ iχtilet ruxara,0.0,8.8849,0.75,2
+My car is still not in the yard.,izd main rigida maba.,izdɨ mašin rigida mabdiš. | izdɨ mašin rigida amabdiš. | izdɨ mašin rigida ǯemabdiš.,12.7033,53.057,0.2,3
+Children do not sit on the floor.,izd ala a,χɨnimer südqʼüradiš qʼula. | χɨnimer ǯile sitqʼɨradiš.,0.0,5.3125,0.7917,2
+the bread that our mom usually bakes,the bread that our mom usually bakes,nine xɨw haʔad | ixdɨ nindɨ χɨlid xɨw | nine haʔad xɨw,0.0,8.0476,1.55,3
+The guy who is about to buy a car,izd did heleki ala jii,gada mašin lewšusdɨ | mašin lewšusdɨ gada,0.0,9.8096,0.9474,2
+(average),,,0.8521,7.8369,1.3494,

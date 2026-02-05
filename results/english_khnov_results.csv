@@ -1,0 +1,37 @@
+source,hypothesis,references,BLEU,chrF,CER,n_refs
+a hair,ud,čʼar | čʼar | čʼar | čʼar,0.0,0.0,1.0,4
+burdock,jid,paˁrqʼun | päˁrqʼun | pärqʼun | päˁrqʼun,0.0,0.0,1.0,4
+chicken,jid,kʼatʼ | kʼatʼ | kʼatʼ | kʼatʼ,0.0,0.0,1.0,4
+"collective work of a village, used to happen in the old days","kollektive Arbeit eines Dorfes, u.a. in der alten Zeit",mäl | mälʲ | mäl | mälʲ | mälʲ,0.0,2.8736,13.25,5
+cuckoo,jikd,giːgub | giːgub | giːgub | gíjgup,0.0,7.8125,0.8,4
+shed,jid,ʋiš | ʋixʲ | vixʲ | viš,0.0,17.5439,0.6667,4
+snake,südaq,ɣar | ɣar | ɣar | ɣar,0.0,9.8039,1.3333,4
+sun,jid al,ʋirij | ʋirij | virij | viríj,0.0,8.0,0.8333,4
+water,jikd,šed | xed | xʲed | šed,0.0,12.5,0.75,4
+There are many fish in the water.,jiiri ald jii,xida bala baluʁ ana wiʔi | xida bala baluʁ ana wiʔi | šiːda bala baluʁma ana jiʔi | xida bala baluʁ ana wiʔi | xida bala baluʁ ana wiʔi | šiːda bala baluʁma ana jiʔi,14.1272,10.7768,0.68,6
+Hot milk. Hot water.,hawad jii wii. hawad,bikʼdɨ nek. bikʼɨd xed,10.6822,6.8627,0.8,1
+Hot water,härte u,bikʼid xed | bikʼid xed,0.0,2.193,0.8889,2
+The woman is good.,jixjd al jii.,xɨdɨldɨ jiχa riʔi,0.0,15.445,0.6875,1
+Goats,jid,cʼihe | cʼihe | cʼiher | cʼihe | cʼiher,0.0,8.7719,0.75,5
+tip of the horn,ud jiid,kačilɨd kʼʲükʼʲ | kačilɨd kʼʲükʼʲ | kačilɨd kʼʲükʼʲ | kačilɨd kʼʲükʼʲ | kačilɨd kʼʲükʼʲ | kačilɨd kʼʲükʼʲ,0.0,7.8747,0.7692,6
+Cow,qad,zär (zar) | zär,0.0,4.7619,0.8889,2
+cow,kal,zär | zär,0.0,0.0,1.0,2
+The cat is lying under the table.,jixjd jii al jii.,gät luwuku wiʔi ustulaχda | gät luwuku wiʔi ustuladɨ qʼaneχda | ustuladɨ qʼaneχda suwqʼu wiʔi gät | ustulaχda qʼaneχda suwqʼu wiʔi gät | gät luwuku wiʔi ustulaχda | gät luwuku wiʔi ustuladɨ qʼaneχda,0.0,5.9982,0.8,6
+horse,riid,jabɨ | balkan | jabɨ | balkan,0.0,6.25,1.0,4
+My sisters live in the village.,jixjd ni ud jii al,jixid rišijma ješämiš diʔi muˤqa | jixid rišijma ješämiš diʔi muˤqa | jixid rišijma ješämiš diʔi muˤqa,0.0,11.4591,0.6333,3
+my knife,kümekj,jishdɨ kantifan | išdɨ kanʼtɨdifan | išdɨ kanʼtɨfan | jishid kantʼ | jixid kantʼ,0.0,3.9683,0.9,5
+Guests left Rasul.,jixjd rasuld rii,rasulɨkla qɨtxɨ diʔi mihmanar | rasulɨkla qɨtxɨri mihmanar | rasulɨkla qɨtxɨ diʔi mihmanar,0.0,16.8414,0.8214,3
+plum,güzgö,dambɨl | dambɨl,0.0,0.0,1.0,2
+brother's dog,ud u,šuˤdɨ χij | šuˤdɨ χij | šuˤdɨ χij,0.0,17.1835,0.625,3
+You said that.,u jii jii,ʁuǯ mid hɨfɨr i | ʁuǯ hawadɨ hɨfɨ i | ʁuǯ hawad hɨfɨri,0.0,8.0513,0.6,3
+My sister is a doctor.,jixjd ni al di.,išdɨ riši duχtur ri. | išdɨ riši duχtur riʔi. | jixʲdɨ riši duχtur riʔi. | išdɨ riši duχtur riʔi.,10.6822,20.2761,0.5217,4
+There is a picture on the wall.,jixjd jii al jii,barija ʁana šikɨl. | barija ʁana i šikɨl. | barija ʁa šikɨl.,0.0,7.2464,0.75,3
+Find out when he will come back.,jixjd rii al jii,hacʼaraqʼ mɨs hawadɨ aquˤʁus idä. | hacʼaraqʼ mɨs hawadɨ aquʁuˤs idä. | ʁuǯ hacʼaraʔ hawadɨ mɨd aquʁüsdɨ idä. | hacʼaraʔ hawad mɨs aquʁusida. | hacʼaraqʼ mɨs hawadɨ aquˤʁus idä.,0.0,5.0371,0.7778,5
+Don't become a doctor.,jid ur jii,duχtur maˤʁʷ | duχtur maˤʁʷ | aj bala duχtur maʁʷ | ʁʷakla duχtur maʁʷ | maˤʁʷ duχtur | duχtur maˤʁʷ,0.0,9.0845,0.7273,6
+да,ji,"hawanara haˤmiše rɨfɨri ""e"" | hawanara hemiše rɨfɨri ""ä"" | hawnara har jiʁa rɨfɨri ütkü i | hownara hariʁa ""e"" rɨfɨri | hownara hariʁa ""e"" rɨfɨrɨ | hawanara haˤmiše rɨfɨri ""e""",0.0,7.4903,0.9333,6
+My father was home for now.,jixjd did hele ala amarana.,naqʼ išdɨ dada χala ana ina. | naqʼ išdɨ dada χala marana ina. | jišdɨ did χala marana ina. | jixʲdɨ did hele χala marana ina. | jixʲdɨ did hele χala amarana ina.,16.3412,59.9305,0.1818,5
+My brother smokes a lot.,jixjd u rua rii.,išdɨ šura bala (pʼapʼrus) ruʔare. | išdɨ šura bala (pʼapʼrus) rüʔare. | jišdɨ šura pʼapʼrus bala ruʔari. | jišdɨ jušura bala ruʔari pʼapʼrus. | išdɨ šura bala ruʔadɨʔɨ. | jixdɨ šura bala pʼapʼrus rüʔari. | jixdɨ šura bala pʼapʼrus ruʔari.,10.6822,20.8609,0.5862,7
+water that has boiled,jid ud,ufud šed | hufud šed | hufud xʲed,0.0,12.6639,0.625,3
+water that is about to boil.,jid jii jii.,hufasɨd xʲed.,15.9736,7.3195,0.6923,1
+Mom continues to milk the cow.,mama hawad rii jii,nine hele zär wezanawi. | nine hele zär wezana marana ri. | ninä hala zebir jezanä jiʔi. | ninä hala zebir jezanä marana. | mamaje hala wezanä wi zär. | mamaje hala wezanä wiʔi. | mamaje zär wezanä marana riʔi. | mamaje hele zär wezanawɨ. | mamaje hele zär wiʔi. | nine hele wezanä wi zär. | nine zär wezanä marana ri.,9.6885,18.2078,0.5217,11
+(average),,,2.5193,10.0882,1.137,

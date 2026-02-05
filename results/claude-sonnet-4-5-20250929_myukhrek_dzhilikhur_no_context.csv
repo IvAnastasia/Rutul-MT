@@ -1,0 +1,60 @@
+source,hypothesis,llm_response,references,BLEU,chrF,CER,n_refs
+tükʲ,tʃʼikʲ,tʃʼikʲ,tükʲ,0.0,24.4099,0.75,1
+dušman,duʃman,duʃman,dušman,100.0,100.0,0.0,1
+nüšej,nüʃej,nüʃej,nüšej,100.0,100.0,0.0,1
+labgʷantaj,labʷantaj,labʷantaj,labgʷantaj | lebgʷantaj,0.0,55.8286,0.1,2
+ǯed,dʒed,dʒed,ǯed | ǯad,0.0,36.0082,0.6667,2
+jakʷas,jakʷas,jakʷas,jakʷas | jekʷas,100.0,100.0,0.0,2
+paxʷ,paw,paw,paf | paxʷ,0.0,38.8889,0.3333,2
+bekʼʲ,bekʼʷ,bekʼʷ,bekʼʲ,0.0,54.3333,0.2,1
+ürdeɣʲ,irdəɣʲ,irdəɣʲ,urdej,0.0,12.4551,0.8,1
+ürdej,irdej,irdej,urdej,0.0,54.3333,0.2,1
+allahar xɨdɨldɨ harɨri,allahar xɨdɨldɨ harɨri,allahar xɨdɨldɨ harɨri,allahara xɨdɨldɨ harɨri | allahara xɨdɨldɨ harɨrʔa,55.0321,80.9238,0.0435,2
+šur riše reš harɨr.,šur riše reš xarɨr.,šur riše reš xarɨr.,šura riši rešes hawɨrʔa. | šura riši mažbɨr harɨri rešes.,10.6822,22.3396,0.3333,2
+xijikʲ bala baluʁmar ki,xijikʲ bala baluʁmar ke,xijikʲ bala baluʁmar ke,xijikʲ bala baluʁmar ki,59.4604,94.2304,0.0435,1
+darwaza,darwaza,darwaza,worota | darwaza | rak,100.0,100.0,0.0,3
+eˤkʷal,eˤkʷel,eˤkʷel,ekʷal,0.0,20.1476,0.4,1
+bikʼerdɨ nek.,bikʼerdɨ nik.,bikʼerdɨ nik.,bikʼerdɨ nek.,34.6681,71.6324,0.0769,1
+witʲ dalgas.,witʃ dalgas.,witʃ dalgas.,wɨt mɨslʲaʔat was dalgas. | wɨt mɨslʲaʔat wɨt dalgas. | wit iχteladbɨr haʔas.,28.2544,26.9904,0.6,3
+χɨnimar gidχɨˤra χaldɨ quʔuna,χɨnimar gidχɨˤra χaldɨ qʷʼuna,χɨnimar gidχɨˤra χaldɨ qʷʼuna,χɨnimar χaldɨ jɨˤqʼaχda gɨˤdχara | χɨnimar gʲɨdχɨra χaldɨ giraʁdɨ,18.9959,46.0804,0.3333,2
+xɨdɨldɨ hɨχ rišira,xɨdɨldɨ hɨχ rišira,xɨdɨldɨ hɨχ rišira,xɨdɨldɨ hɨχ rišira | xɨdɨldɨ rišira hɨχdɨ | ?xɨdɨldɨ hɨχa rišira,100.0,100.0,0.0,3
+kačildɨ,kačilde,kačilde,kačilmɨd | kačildɨ,0.0,73.4524,0.1429,2
+čʼinakʼ,tʼinakʼ,tʼinakʼ,čʼinakʼ,0.0,73.4524,0.1429,1
+get sabxɨr a ustulad qaneχda,get sabxɨr a ustulaː qaneχda,get sabxɨr a ustulaː qaneχda,get iskʼamad saʔna aw subqʼura,10.6822,14.484,0.7333,1
+izdɨ šudda ijčʼes kʲäʁečʼus necʼurukla teʔ,izdɨ šudda ijčʼes kʲäʁečʼus necʼurukla teʔ,izdɨ šudda ijčʼes kʲäʁečʼus necʼurukla teʔ,izdɨ šudda xijkla teʔ kʲaʁačʼus jikɨsɨ | izdɨ šudda χeda ara kʲaʁačus hɨkɨsɨ,17.9652,40.5072,0.5789,2
+musara xijikʲla baluʁ χʷabgɨr i,musara xijikʲla baluʁ χʷabɨr i,musara xijikʲla baluʁ χʷabɨr i,musa xijikla baluʁ xʷabgɨra | mɨsara xʷabgɨr baluʁ xijikla | xijikʲla musara χʷabgɨri baluʁ,14.0585,56.3659,0.2593,3
+"sabajdɨ gʷalaχ waʔara, tin aw suqʼura.","sabajdɨ gʷalaχ waʔara, tin aw suqʼura.","sabajdɨ gʷalaχ waʔara, tin aw suqʼura.","sabajnur gʷalaχ waʔara, tinbajnur kef deʔera. | sɨnur gʷalaχ waʔara, maddɨbajdɨ aw suχura.",23.3569,49.0182,0.3556,2
+"sɨnur hɨʔɨraj, qʼunur hɨʔɨra dišij.","sɨnur hɨʔɨraj, qʼunur hɨʔɨra diʃij.","sɨnur hɨʔɨraj, qʼunur hɨʔɨra diʃij.","sɨnow hɨʔɨra, qʼuˤnura hɨʔɨr adɨš. | sɨnur hɨʔɨra, qʼuˤnur hɨʔɨr dɨš.",9.2875,60.804,0.1875,2
+"sɨnura gʷalaχ xabɨr riʔi, qʼuˤnow xabɨra dɨš.","zynura gʷalaχ xabɨr riʔi, qʼuˤnow xabɨra dyš.","zynura gʷalaχ xabɨr riʔi, qʼuˤnow xabɨra dyš.","sɨnow hɨʔɨra, qʼuˤnura hɨʔɨr adɨš. | sɨnur hɨʔɨra, qʼuˤnur hɨʔɨr dɨš.",5.6698,29.396,0.7812,2
+"sɨnur hɨʔɨraj, qʼuˤnur hɨʔɨra dišij.","sɨnur hɨʔɨraj, qʼuˤnur hɨʔɨra diʃij.","sɨnur hɨʔɨraj, qʼuˤnur hɨʔɨra diʃij.","sɨnow hɨʔɨra, qʼuˤnura hɨʔɨr adɨš. | sɨnur hɨʔɨra, qʼuˤnur hɨʔɨr dɨš.",16.5158,73.4378,0.1562,2
+hanow huxur iː jiqʼa xur. hanow ruxura iː qumeˤju xur.,hanow huxur iː jiqʼa xur. hanow ruxura iː qumeˤju xur.,hanow huxur iː jiqʼa xur. hanow ruxura iː qumeˤju xur.,hanow jiqʼ huxuri. hanow meˤjuʁ huxuri. | hanur huxur aː jiqʼa xur. hanur huxur aː meˤjuˤʁ xur.,16.5904,49.8543,0.2264,2
+χalbɨr,χalbɨr,χalbɨr,χalbɨr,100.0,100.0,0.0,1
+kixʲ,kix,kix,kixʲ! kixʲa | kixʲaʔ,0.0,43.7262,0.5,2
+sat rešej,sat rešej,sat rešej,sat ješej | hɨggan ješej | hɨggan rešej,50.0,38.1548,0.1111,3
+rasul zer owqubdabɨr.,rasul zer owqubdabɨr.,rasul zer owqubdabɨr.,rasula zer luwka hapɨr.,14.794,26.5974,0.3478,1
+rasul zer luwka habɨr.,rasul zer luχka habɨr.,rasul zer luχka habɨr.,rasula zer luwka hapɨr.,12.7033,41.3317,0.1304,1
+necʼurura,necʼurura,necʼurura,necʼurur | χijir | necʼurura,100.0,100.0,0.0,3
+baluʁ,baluχ,baluχ,baluʁ,0.0,54.3333,0.2,1
+jiχdɨ edem.,jɨχdɨ edem.,jɨχdɨ edem.,hɨχdɨ edem.,55.0321,85.9061,0.0909,1
+awɨlkʼad tɨla,awɨlkʼad tɨla,awɨlkʼad tɨla,awarɢad tɨla | awɨlkad tɨla | awɨlɢad tɨla,50.0,63.5548,0.0833,3
+lɨxijid,lɨxɨjɨd,lɨxɨjɨd,lɨχɨjid | xačildɨ,0.0,17.4603,0.2857,2
+eč irdɨ wiʔi,eč irdɨ biʔi,eč irdɨ biʔi,eč irdɨ wiʔi | eč ira wiʔi | eč ir wiʔi | eč wiʔi irdɨ,55.0321,54.4114,0.0833,4
+izdɨ šu maˤʔlim i.,izdɨ šu maˤʕlim i.,izdɨ šu maˤʕlim i.,izdɨ šu maˤʔlim i. | izdɨ šu maˤʔlim jiʔi. | izdɨ šu maˤʔlim i jiʔi.,30.2138,69.5305,0.0556,3
+izdɨ riši duχtur riʔi.,izdɨ riši duχtur riʔi.,izdɨ riši duχtur riʔi.,izdɨ riši duχtur ri. | izdɨ riši duχtur riʔi. | izdɨ riši duχtur riʔiː.,100.0,100.0,0.0,3
+izdɨ šu maˤʔlim diš. mid išdɨ χal diš.,izdɨ šu maˤʔlim diš. mid išdɨ χal diš.,izdɨ šu maˤʔlim diš. mid išdɨ χal diš.,izdɨ šu maˤʔlim diš. hemid išdɨ χal diš. | izdɨ šu maˤʔlim diš. mid išdɨ χal diš.,100.0,100.0,0.0,2
+izdɨ nin χal adiš.,izdɨ nin χal ediš.,izdɨ nin χal ediš.,izdɨ nin χal adiš. | izdɨ nin χale arɨrgardiš. | izdɨ nin χal mardiš. | izdɨ nin χal amardiš.,42.7287,71.1971,0.0556,4
+izdɨ mašin galiχda adiš.,izdɨ mašin galiχda ediš.,izdɨ mašin galiχda ediš.,izdɨ mašin galeχda gidiš. | izdɨ mašin maˤhli adiš. | izdɨ mašin galeχda mabdiš. | izdɨ mašin maˤhli awɨlgardiš. | izdɨ mašin maˤhli amabdiš. | izdɨ mašin maˤhli mabdiš.,23.6435,63.1189,0.12,6
+stola kitab ʁa.,stola kitab ha.,stola kitab ha.,ustʼula kitab ʁa. | ustʼula kitab ʁanaj. | iskʼama uː kitab ʁanaji. | iskʼama uː kitab ʁa.,18.9959,42.9149,0.2353,4
+ustʼulaχda get wiʔi.,ustʼulaχda get wiʔi.,ustʼulaχda get wiʔi.,ustʼulaχda get gi. | ustʼulaχda get ginaw. | iskʼamad qʼaneχda get ginawi. | iskʼamad qʼaneχda get gi.,35.3553,78.279,0.1667,4
+izdɨ šu maˤʔlim jiširij.,izdɨ šu maˤʔlim jiširij.,izdɨ šu maˤʔlim jiširij.,izdɨ šu maˤʔlim jiʔij.,42.7287,79.0423,0.1364,1
+ečbɨr irʲ jišir a,ečbɨr irʲ jišir a,ečbɨr irʲ jišir a,ečbɨr uže ir jišira,15.9736,46.3814,0.3158,1
+ǯuʁuˤrajma maʔ.,ʒuʁuˤrajma maʔ.,ʒuʁuˤrajma maʔ.,ǯuʁuˤrajšin maʔ. | ǯuʁuˤra maʔ. | ǯičʼera maʔ. | ǯičʼerajšixun maʔ. | ǯuʁuˤrajšixun maʔ.,55.0321,59.4874,0.25,5
+vidrije uze xed madiš.,vidrijɨ uzɨ xɨd madiš.,vidrijɨ uzɨ xɨd madiš.,vidrije xed amadiš. | vidrije xed madiš. | vidri xed amadiš.,21.3644,55.5894,0.3333,3
+paɣa zad zer wezasdiš.,paɣa zad zer wezirdiš.,paɣa zad zer wezirdiš.,paga zad zer wezasdiš.,23.6435,56.8284,0.1364,1
+hemid xɨw hammiše izdɨ nin haʔadi,hemid xɨw hammiše isdɨ nin haʔadi,hemid xɨw hammiše isdɨ nin haʔadi,xɨw nine haˤmmiše haʔad | xɨw hammiše haʔadkaldɨ nine,16.2334,55.2817,0.7778,2
+larsasdɨ xed.,larsasda xed.,larsasda xed.,xed habɨsama larsasdɨ ji. | larsasdɨ xed. | xed larsasdɨ.,55.0321,60.852,0.0769,3
+hanura har naˤχana wezarawi zer,hanura har naˤχana wazarawi zer,hanura har naˤχana wazarawi zer,heminura har naˤχan wezara wi zer | heminura har naˤχan wezaraw zer | hanur har naˤχan wezaraw zer,12.7033,67.7828,0.1429,3
+hanura jek huxuri,hanura jek huxuri,hanura jek huxuri,minura huxaʔara jek | hanura jek huxuraj,55.0321,86.2379,0.1111,2
+hanura wezɨri zer,hanura wezɨri zer,hanura wezɨri zer,minura zer wezɨra | hanur zer wižɨra,27.5161,39.644,0.5625,2
+hanur uže wezɨri zer,hanur uže wezɨri zer,hanur uže wezɨri zer,minura zer wezɨra | hanur zer wižɨra,18.9959,33.6983,0.625,2
+(average),,,,33.6892,59.4951,0.2479,
